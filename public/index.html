@@ -1,1 +1,36 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>Roaz Arena</title><link rel="stylesheet" href="style.css"></head><body><header>⚡ ROAZ ARENA <span id="status">Connecting...</span></header><section class="join"><input id="name" maxlength="16" placeholder="Your name"><button id="join">JOIN</button></section><canvas id="game" width="800" height="450"></canvas><div class="info"><span id="count">Players: 0</span><span id="mine"></span></div><div class="pad"><button data-k="up">▲</button><div><button data-k="left">◀</button><button data-k="down">▼</button><button data-k="right">▶</button></div></div><script src="/socket.io/socket.io.js"></script><script src="game.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Roaz Arena 3D</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="menu">
+  <div class="logo">⚡ ROAZ ARENA 3D</div>
+  <p>Online Multiplayer Prototype</p>
+  <input id="name" maxlength="16" placeholder="Your name">
+  <button id="join">PLAY ONLINE</button>
+  <small id="connection">Connecting...</small>
+</div>
+
+<div id="hud" class="hidden">
+  <div class="topbar">
+    <b>⚡ ROAZ ARENA</b>
+    <span id="players">Players: 0</span>
+    <span id="score">KOs: 0</span>
+  </div>
+  <div id="health"><span></span></div>
+  <div id="message"></div>
+</div>
+
+<div id="touch" class="hidden">
+  <div id="joystick"><div id="stick"></div></div>
+  <button id="fire">●</button>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script type="module" src="game.js"></script>
+</body>
+</html>
