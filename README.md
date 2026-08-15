@@ -1,18 +1,25 @@
-# Roaz Arena
+# ROAZ ARENA 3D
 
-A tiny real-time multiplayer browser game using Node.js, Express and Socket.IO.
+A browser-based 3D online multiplayer arena prototype.
 
-## Run
-1. Install Node.js.
-2. Open this folder in a terminal.
-3. Run `npm install`
-4. Run `npm start`
-5. Open `http://localhost:3000`
-6. Open the same address on another device on the same network, or deploy the server to a Node.js host.
+## Run locally
+npm install
+npm start
 
-## Controls
-Desktop: WASD / Arrow keys.
-Mobile: touch D-pad.
+Then open http://localhost:3000
 
-## Next upgrades
-Weapons, bullets, health, rooms, matchmaking, coins, maps, sounds, accounts and an Android wrapper can be added on top of this base.
+## Deploy
+Use any Node.js web host. Build: `npm install`, Start: `npm start`.
+
+GitHub Pages alone cannot run the Socket.IO Node server.
+
+## Included
+- Three.js 3D arena
+- Online multiplayer via Socket.IO
+- Player movement
+- Mobile joystick
+- Desktop WASD
+- Shooting tracer
+- HP and KO score
+- Respawn
+- Random arena obstacles
